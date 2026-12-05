@@ -1,0 +1,75 @@
+/* Hallmark · posture: restrained · shape: app screen · nav: herdado da LP v1 · footer: herdado da LP v1 · hero: herdado da LP v1 */
+/* StockSection (LP Lifan v2, 28/11/2026). Fundo neutro, cor só com sentido:
+   verde = tem (notícia boa), cinza = consulte / não trabalhamos. O título
+   escrito carrega o significado; a cor só reforça. */
+/* .stock na frente: o CSS crítico inline pinta .eyebrow de branco (feito pro topo navy) */
+:root { --stock-card: #fff; }
+.stock .stock-eyebrow { color: var(--muted); margin-bottom: 12px; }
+.stock-lead { max-width: 56ch; margin: 16px 0 0; font-size: 17px; color: var(--muted); }
+
+/* uma lista embaixo da outra (mesma ordem do celular); na tela larga cada
+   lista abre em 3 colunas, sem sobrar espaço vazio em nenhum cartão */
+.stock-grid { display: grid; gap: 16px; margin-top: 32px; }
+@media (min-width: 861px) {
+  .stock-list { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 32px; }
+}
+
+.stock-card {
+  background: var(--stock-card);
+  border: 1px solid var(--off-2);
+  border-radius: var(--r-lg);
+  padding: 24px 24px 8px;
+}
+.stock-head { display: flex; align-items: center; gap: 12px; }
+.stock-ico { flex: none; color: var(--muted); }
+.is-temos .stock-ico { color: var(--ok); }
+.stock-ttl {
+  margin: 0;
+  font-family: var(--f-head);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.stock-note { margin: 8px 0 0 32px; font-size: 14px; color: var(--muted); }
+
+.stock-list { list-style: none; margin: 16px 0 0; padding: 0; }
+.stock-list li {
+  padding: 12px 0;
+  border-top: 1px solid var(--off-2);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.stock-list b { font-size: 16px; font-weight: 600; color: var(--ink); }
+.stock-list span { font-size: 14px; color: var(--muted); line-height: 1.4; }
+.is-nao .stock-list b { font-weight: 500; color: var(--muted); }
+
+.stock-cta {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  border-top: 1px solid var(--off-2);
+}
+.stock-cta p { margin: 0; font-size: 17px; font-weight: 600; color: var(--ink); }
+.stock-cta .btn { min-height: 48px; }
+.stock-cta .btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.stock-cta .btn:active { transform: translateY(1px); }
+
+@media (max-width: 720px) {
+  .stock-lead { font-size: 16px; }
+  .stock-card { padding: 16px 16px 4px; }
+  .stock-cta { flex-direction: column; align-items: stretch; text-align: center; }
+  .stock-cta .btn { width: 100%; }
+}
+
+/* Faixa final: o CSS crítico inline (.container{padding:0 20px}) zera o respiro
+   de .final-cta e o título encosta no topo da faixa navy — acontece na v1 também.
+   Corrigido só aqui (v2); na v1 fica igual até a troca ser aprovada. */
+.sec-navy .final-cta { padding: 88px 20px; }
+@media (max-width: 720px) { .sec-navy .final-cta { padding: 56px 16px 64px; } }

@@ -102,7 +102,7 @@ async function main() {
 
   const entries = await readdir(LANDING_BASE_DIR, { withFileTypes: true });
   const lps = entries
-    .filter((e) => e.isDirectory() && !e.name.startsWith('_') && e.name !== 'api')
+    .filter((e) => e.isDirectory() && !e.name.startsWith('_') && !['api', 'v2'].includes(e.name))
     .map((e) => e.name);
 
   let failures = 0;

@@ -1,0 +1,22 @@
+.pv { background: var(--off); color: var(--ink); padding-bottom: 96px; min-height: 100vh; }
+.pv-wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+.pv header { background: var(--navy); color: var(--off); padding: 20px 0 24px; }
+.pv header img { display: block; height: auto; }
+.pv h1 { margin: 16px 0 8px; font-family: var(--f-head); font-weight: 800; font-size: 34px; line-height: 1; text-transform: uppercase; }
+.pv header p { margin: 0; font-size: 16px; line-height: 1.4; }
+.pv h2 { margin: 24px 0 12px; font-family: var(--f-head); font-weight: 800; font-size: 24px; text-transform: uppercase; }
+.pv ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 720px) { .pv ul { grid-template-columns: 1fr 1fr; } }
+.pv li { display: grid; grid-template-columns: 128px 1fr; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--off-2); border-radius: var(--r-lg); padding: 12px; }
+.pv li img { width: 100%; height: auto; }
+.pv li h3 { margin: 4px 0; font-size: 16px; line-height: 1.25; }
+.pv li p { margin: 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
+.pv li .pv-cod { font-family: var(--f-mono); font-size: 15px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.pv li .pv-preco { margin-top: 6px; font-weight: 700; color: var(--ink); }
+.pv-selo { font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+.is-temos .pv-selo { color: var(--ok); }
+.pv .pv-rodape { margin: 32px auto 0; padding-bottom: 16px; font-size: 13px; color: var(--muted); }
+.pv-rodape a { color: inherit; text-decoration: underline; }
+.pv-barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--navy); padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+.pv-barra a { display: flex; align-items: center; justify-content: center; gap: 10px; max-width: 480px; min-height: 52px; margin: 0 auto; border-radius: var(--r-md); background: var(--red); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+.pv-barra a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }

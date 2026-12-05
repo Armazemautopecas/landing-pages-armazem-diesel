@@ -1,0 +1,404 @@
+{
+  "_doc": "LPs v2 (/injecao-diesel/v2/<slug>/). Estoque = saldo disponível no M8 (saldo - pedidos abertos), peça avulsa, em 28/11/2026. O slug é o da LP no ar (mesmo rastreio de WhatsApp).",
+  "maquinas": {
+    "caterpillar": {
+      "hero_sub": "Bico injetor com estoque pra 320D, 312D, C7, C9, C9.3, C6.4, C6.6 e rolos compactadores. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua Caterpillar",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 326-4700",
+            "ex": "Escavadeira 320D"
+          },
+          {
+            "ttl": "Bico injetor KS.320-0690 (marca KS)",
+            "ex": "Escavadeira 320D C6.6"
+          },
+          {
+            "ttl": "Bico injetor 326-4756",
+            "ex": "312D e 312DI"
+          },
+          {
+            "ttl": "Bico injetor 328-2585 / 10R-7225",
+            "ex": "Motores C7 e C9"
+          },
+          {
+            "ttl": "Bico injetor 617-1905",
+            "ex": "Motor C9.3: 336, 340, 345 GC e 350"
+          },
+          {
+            "ttl": "Bico injetor 10R7672 / 2645A747",
+            "ex": "C6.4, escavadeira 320D / Perkins"
+          },
+          {
+            "ttl": "Bico injetor 321-3600 / 2645A753",
+            "ex": "C6.6: D6N e D5R / Perkins 1106D"
+          },
+          {
+            "ttl": "Bico injetor 0445120400 / 0445120399",
+            "ex": "Rolos CP44B, CS54B, CB-66B, CP54B"
+          },
+          {
+            "ttl": "Bico injetor 230-8999",
+            "ex": "Original Caterpillar"
+          },
+          {
+            "ttl": "Kit reparo do bico 326-4700",
+            "ex": "Escavadeira 320D"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 127-8216",
+            "ex": "Motores 3114 e 3116"
+          }
+        ]
+      }
+    },
+    "john-deere": {
+      "hero_sub": "Bico injetor com estoque pra motores PowerTech 4045, 6068 e 6090, tratores e máquinas. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua John Deere",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 095000-6490 / DZ100217",
+            "ex": "PowerTech 4045T e 6068T: trator 7430, colheitadeiras 3520 e 3522"
+          },
+          {
+            "ttl": "Bico injetor 095000-6312 / RE530362 / DZ100212",
+            "ex": "410J, 450K, 550K, 550J, 6100D, 700"
+          },
+          {
+            "ttl": "Bico injetor 095000-6880 / DZ100218",
+            "ex": "PowerTech 4.5 e 6.8"
+          },
+          {
+            "ttl": "Bico injetor 095000-6480 / DZ100221",
+            "ex": "Motores 6068 e 6090: tratores 8130 a 8530, escavadeira 350GLC"
+          },
+          {
+            "ttl": "Bico injetor 095000-5050 / RE507860",
+            "ex": "Motores 4045 e 6068, séries 6020 e 7020"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 095000-6491 / RE529118",
+            "ex": "Tratores 7530 e 7830 após 2010"
+          }
+        ]
+      }
+    },
+    "komatsu": {
+      "hero_sub": "Bico injetor com estoque pra PC200-8, PC220-8, PC300, PC400 e tratores D31 e D37. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua Komatsu",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 0445120059",
+            "ex": "PC200-8 e PC220-8 (QSB 6.7), Case CX210"
+          },
+          {
+            "ttl": "Bico injetor 0445120236 / 6745-12-3100",
+            "ex": "PC300 (QSL9 8.9), New Holland e Case"
+          },
+          {
+            "ttl": "Bico injetor 0445110307 / 6271113100",
+            "ex": "Tratores D31 e D37 (QSB 3.3)"
+          },
+          {
+            "ttl": "Bico injetor 6156-11-3300",
+            "ex": "PC400"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 0445120231",
+            "ex": "PC200, PC220 e PC270 (QSB 6.7 / 4.5)"
+          },
+          {
+            "ttl": "Bico injetor 095000-6070 / 6251-11-3100",
+            "ex": "PC400-8, PC450-8 e WA470-6 (SAA6D125E)"
+          }
+        ]
+      }
+    },
+    "jcb": {
+      "hero_sub": "Bico injetor, válvula e ponteira com estoque pra JS200, JS210, JS220 e 416S. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua JCB",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor EJBR05001D / 320/06623",
+            "ex": "JCB 200, 320 e 416S, motor 4.4 (JS200 e JS220)"
+          },
+          {
+            "ttl": "Bico injetor 28270450 / 320/06828",
+            "ex": "Escavadeira JS210 4.8"
+          },
+          {
+            "ttl": "Ponteira e válvula do bico EJBR05001D",
+            "ex": "Motor 4.4"
+          },
+          {
+            "ttl": "Ponteira e válvula do bico 28270450",
+            "ex": "Escavadeira JS210 4.8"
+          },
+          {
+            "ttl": "Válvula IMV 294200-0650",
+            "ex": "Bomba injetora dos motores 4HK1 e 6HK1"
+          },
+          {
+            "ttl": "Bomba injetora Delphi 28568252",
+            "ex": "JCB 320, motor 4.4 common rail"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 28258683 / 320/06833",
+            "ex": "JS200 T3 4.8"
+          }
+        ]
+      }
+    },
+    "new-holland": {
+      "hero_sub": "Bico injetor com estoque pra colheitadeiras CR, 7040, 7060 e trator T4. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua New Holland",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 0445120092 / 504194432",
+            "ex": "CR6.80, CR6080, CR9040 e CR9060"
+          },
+          {
+            "ttl": "Bico injetor 0445124036 / 5801906153",
+            "ex": "CR8.80, CR8.90, CR9.80 e CR9.90 após 2016"
+          },
+          {
+            "ttl": "Bico injetor 0445120075 / 2855135",
+            "ex": "NH 7040 e 7060"
+          },
+          {
+            "ttl": "Bico injetor 0445110540 / 5801569141",
+            "ex": "Trator T4"
+          },
+          {
+            "ttl": "Bico injetor 0445120236 / 6745-12-3100",
+            "ex": "Máquinas com Cummins QSL9 8.9"
+          },
+          {
+            "ttl": "Bico injetor 095000-6593 / 23670-E0010",
+            "ex": "Motor Hino J08E 7.7"
+          }
+        ],
+        "consulte": []
+      }
+    },
+    "case": {
+      "hero_sub": "Bico injetor com estoque pra 821E, 721E, A8800, CX210 e motor QSL9. Confira o código abaixo.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pra sua Case",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 0445120075 / 2855135",
+            "ex": "Carregadeira 821E, AF413 e AF5130"
+          },
+          {
+            "ttl": "Bico injetor 0445120057 / 2854608",
+            "ex": "721E"
+          },
+          {
+            "ttl": "Bico injetor 0445120092 / 504194432",
+            "ex": "Colheitadeiras A800 e A8800"
+          },
+          {
+            "ttl": "Bico injetor 0445120059",
+            "ex": "Escavadeira CX210"
+          },
+          {
+            "ttl": "Bico injetor 0445120236 / 6745-12-3100",
+            "ex": "Máquinas com Cummins QSL9 8.9"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 87560084R",
+            "ex": "CX130, CX130B, CX135SR e CX160B"
+          }
+        ]
+      }
+    },
+    "valtra": {
+      "hero_sub": "Bico injetor Delphi com estoque pro Valtra BH140. Bomba injetora sob encomenda.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pro seu Valtra",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor Delphi V0020413B1",
+            "ex": "Trator Valtra BH140"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bomba injetora Delphi V8861A420W-13B1",
+            "ex": "620DS (18805), BH180L e 180CV"
+          }
+        ]
+      }
+    },
+    "isuzu": {
+      "hero_sub": "Bico injetor 095000-5471 e válvula IMV com estoque. Outros códigos 4HK1 e 6HK1 sob encomenda.",
+      "estoque": {
+        "eyebrow": "Peças e códigos",
+        "h2_l1": "O que temos",
+        "h2_l2": "pro motor Isuzu",
+        "lead": "Confira o código antes de chamar. Não achou o seu? Pergunte mesmo assim: a gente confere na hora.",
+        "cta_texto": "Mande o código da peça ou o modelo da máquina.",
+        "temos": [
+          {
+            "ttl": "Bico injetor 095000-5471",
+            "ex": "Escavadeiras com motor GH-6HK1XKSS-01D"
+          },
+          {
+            "ttl": "Válvula IMV 294200-0650 / 294000-1190",
+            "ex": "Bomba injetora dos motores 4HK1 e 6HK1"
+          }
+        ],
+        "consulte": [
+          {
+            "ttl": "Bico injetor 095000-8900",
+            "ex": "4HK1 e 6HK1: Case CX220C a CX370C, Hitachi ZX210 a ZX350, JCB JS200 e JS220"
+          },
+          {
+            "ttl": "Bico injetor 295050-1520",
+            "ex": "XCMG XE370D, motor GH-6HK1XKSC-03"
+          }
+        ]
+      }
+    }
+  },
+  "um_botao": {
+    "s10": {
+      "titulo": "Bico injetor S10 e Trailblazer 2.8 diesel",
+      "sub": "Compare o código gravado no seu bico com o da foto e chame no WhatsApp.",
+      "temos": [
+        {
+          "nome": "Denso original, após 2014",
+          "codigo": "295050-0960 / 12640381",
+          "aplicacao": "S10 e Trailblazer 2.8 diesel após 2014",
+          "foto": "295050-0960"
+        }
+      ],
+      "consulte": [
+        {
+          "nome": "Bosch, 2012 até 2013",
+          "codigo": "0445110424 / 0445110354",
+          "aplicacao": "S10 e Trailblazer 2.8 diesel",
+          "foto": "0445110424"
+        },
+        {
+          "nome": "Bosch, MWM 2005 até 2012",
+          "codigo": "0445110231",
+          "aplicacao": "S10 2.8 diesel MWM",
+          "foto": "0445110231"
+        }
+      ]
+    },
+    "hilux": {
+      "titulo": "Bico injetor Toyota Hilux e SW4",
+      "sub": "Ache o seu motor e ano, confira o código gravado no bico e chame no WhatsApp.",
+      "temos": [
+        {
+          "nome": "Hilux 2.5, 2005 até 2010",
+          "codigo": "095000-7761",
+          "aplicacao": "Hilux 2.5 diesel",
+          "foto": "095000-7761"
+        },
+        {
+          "nome": "Hilux 2.5, 2010 até 2012",
+          "codigo": "295050-0810 / 23670-0L110",
+          "aplicacao": "Hilux 2.5 diesel",
+          "foto": "295050-0810"
+        },
+        {
+          "nome": "Hilux 3.0, 2005 até 2010",
+          "codigo": "095000-8290",
+          "aplicacao": "Hilux 3.0 diesel 1KD",
+          "foto": "095000-8290"
+        },
+        {
+          "nome": "Hilux 3.0, 2010 até 2012",
+          "codigo": "295050-0520 / 23670-0L090",
+          "aplicacao": "Hilux 3.0 diesel",
+          "foto": "295050-0520"
+        },
+        {
+          "nome": "Hilux 2.8, após 2016",
+          "codigo": "23670-11030",
+          "aplicacao": "Motor 1GD Euro 6",
+          "foto": "23670-11030"
+        },
+        {
+          "nome": "Hilux 2.8, 2016 até 2024",
+          "codigo": "23670-19035",
+          "aplicacao": "Hilux 2.8 TDI SRV",
+          "foto": "23670-19035"
+        },
+        {
+          "nome": "SW4 2.8, 2018 até 2020",
+          "codigo": "23670-0E060 / 23670-09470",
+          "aplicacao": "Motor 1GD",
+          "foto": "23670-0E060"
+        },
+        {
+          "nome": "SW4 2.8, após 2021",
+          "codigo": "295700-0550 / 23670-0E010",
+          "aplicacao": "Hilux SW4 2.8 diesel",
+          "foto": "295700-0550"
+        },
+        {
+          "nome": "Hilux 2.8, após 2022",
+          "codigo": "23670-39485",
+          "aplicacao": "Motor 1GD-FTV",
+          "foto": "23670-39485"
+        }
+      ],
+      "consulte": [
+        {
+          "nome": "Hilux e SW4 3.0, 2013 até 2016",
+          "codigo": "23670-30270",
+          "aplicacao": "3.0 com chicote de 6 fios",
+          "foto": "23670-30270"
+        }
+      ]
+    }
+  }
+}
